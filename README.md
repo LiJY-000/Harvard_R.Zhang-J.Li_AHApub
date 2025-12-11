@@ -1,5 +1,3 @@
-# Harvard_R.Zhang-J.Li_AHApub
-
 # Associations between Triglyceride-glucose-obesity Indicators with Cardiovascular Disease Across Combination of Body Mass Index and Central Obesity Categories: The China Health and Retirement Longitudinal Study
 
 # Introduction: 
